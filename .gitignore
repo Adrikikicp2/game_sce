@@ -1,7 +1,6 @@
 portal2.exe
 portal2_win64.exe
 srcds_win64.exe
-bin/*
 bin/win64/*
 
 portal2/
@@ -37,4 +36,4 @@ dinodday/
 !bin/win64/zlib1.dll
 
 
-sdktools
+sdktools/
